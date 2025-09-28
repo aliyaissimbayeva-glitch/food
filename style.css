@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fafafa;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ff6347;
+  padding: 1rem;
+  color: #fff;
+}
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+.nav-links a {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  background: #fff;
+  color: #ff6347;
+}
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #ffe5d9;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.2rem;
+  background: #ff6347;
+  color: #fff;
+  border-radius: 5px;
+}
+.hero .btn:hover {
+  background: #e5533d;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 1rem;
+}
+.card {
+  flex: 1 1 250px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}.gallery {
+  display: flex;
+  flex-wrap: wrap;    
+  gap: 16px;
+  justify-content: center;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+.gallery-item {
+  flex: 1 1 250px;   
+  max-width: 300px;  
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background: #fff;
+}
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+.about-section {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.about-section h2 {
+  color: #ff7043;
+  margin-bottom: 10px;
+}
+.social-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #ff6600;
+}
+
+.social-links a:hover {
+  color: #cc3300;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ff6347;
+  color: #fff;
+  margin-top: 40px;
+}
+@media (max-width: 768px) {
+  .gallery-item {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .gallery-item {
+    flex: 1 1 100%;
+  }
+  .about-container {
+    flex-direction: column;
+  }
+}
